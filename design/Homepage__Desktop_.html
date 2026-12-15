@@ -1,0 +1,550 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kompass Print &amp; Zodiac Forms — Printing, Branding &amp; Corporate Gifting</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="391afe5799a4d554===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'kompass-purple': '#2E2B7A',
+        'on-kompass-purple': '#FFFFFF',
+        'kompass-green': '#257A1E',
+        'on-kompass-green': '#FFFFFF',
+        'kompass-orange': '#F08C1A',
+        'on-kompass-orange': '#1E1200',
+        'zodiac-red': '#9B1C1C',
+        'on-zodiac-red': '#FFFFFF',
+        'zodiac-red-container': '#FEE2E2',
+        'on-zodiac-red-container': '#7F1D1D',
+        'light-primary': '#2E2B7A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#ECEBFF',
+        'light-on-primary-container': '#171165',
+        'light-secondary': '#257A1E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCFCE7',
+        'light-on-secondary-container': '#14532D',
+        'light-tertiary': '#C26100',
+        'light-on-tertiary': '#101010',
+        'light-tertiary-container': '#FFEDD5',
+        'light-on-tertiary-container': '#7C2D12',
+        'light-error': '#9B1C1C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F7F8FA',
+        'light-on-background': '#111827',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F8FA',
+        'light-surface-container': '#F1F3F6',
+        'light-surface-container-high': '#E5E7EB',
+        'light-surface-container-highest': '#D1D5DB',
+        'light-on-surface': '#111827',
+        'light-surface-variant': '#EDF0F5',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#D1D5DB',
+        'light-inverse-surface': '#111827',
+        'light-inverse-on-surface': '#F9FAFB',
+        'light-inverse-primary': '#C3C0FF',
+        'light-shadow': '#0B1C30',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Top Sister-Brand & B2B Utility Bar -->
+  <div class="bg-light-surface-container border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-8 py-2 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="font-label text-label-sm text-light-on-surface-variant">Commercial Forms Division:</span>
+        <a href="#zodiac-forms" class="inline-flex items-center gap-2 bg-light-surface px-2.5 py-1 rounded border border-light-outline-variant hover:border-zodiac-red transition-colors duration-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9neN5SpXvSFSwTGrvlsAj1wcj_1iVDKZacthRZ_3Icfn2_I_6vYcgOlj-74NyRmGo8PaD50GeokqK5XvzWvu8APBWqgPA7tVyVN27izTOpNjrYI0ISywK0Kr9EtStsf1e_0wo8Dv3i3Jxp9LJtZdB1Co2uBY_UrU0cIXUXbhB5cN-lcoXbiPpM8rTMVg1K4oyJm_EH43VxAVBuE6ieRX-VnBCbDqfquJDnSfxAShsiJOBAPXldStlb7k" alt="Zodiac Forms" class="h-4 w-auto object-contain" data-stitch-original-src="ee757a984348dfef===../../uploads/zodiac-forms-logo-1f73c2.png">
+        </a>
+        <span class="font-body text-body-sm text-light-on-surface-variant hidden lg:inline">GST-Ready B2B Procurement · Pan-India Dispatch</span>
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="#track-order" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Track Order</a>
+        <a href="#clients" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Our Clients</a>
+        <a href="tel:+919820012345" class="inline-flex items-center gap-1 font-mono text-mono-sm text-light-primary tabular-nums">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">call</span>
+          +91 98200 12345
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Storefront Header with Mega-Menu -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-8 h-20 flex items-center justify-between gap-6">
+      <a href="HomepageDesktop.html" class="flex items-center shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDW3VFEjJpLZHHm16ESX22uCwSwNi1RnTO67XT4PSq2sf2Wisf7v2GcP5I6i6Np9d5Wi9n93zvJnpCn5mCXXk0otMj5gw9i2ibAYOL5Msclh_Hiout5h_i0ZsLBjL9kBUtX2ts3gRgV9oNuAEdGO2R04rSmBbyq2s4TDmFrN9G58YwxCIYymclWX2a4rcIEdc-GDlpMJsGgbR1rgBm38lYH6wrjIKZ20q47fkRKzZjxCEYrNtaCagBsfv0" alt="Kompass Print" class="h-12 w-auto object-contain" data-stitch-original-src="d1947d8bfa5f2cbd===../../uploads/kompass-logo_details-f57656.png">
+      </a>
+
+      <nav aria-label="Primary Navigation" class="flex items-center gap-6">
+        <div class="relative group">
+          <button type="button" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary py-2">
+            <span>Printing</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+          </button>
+          <!-- Mega Menu Preview on Hover/Focus -->
+          <div class="hidden group-hover:grid grid-cols-3 gap-6 absolute left-0 top-full w-[640px] bg-light-surface border border-light-outline-variant rounded-md shadow-lg p-6 z-40">
+            <div>
+              <p class="font-label text-label-sm text-light-primary uppercase tracking-wider mb-3">Corporate Stationery</p>
+              <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface-variant">
+                <li><a href="#printing" class="hover:text-light-primary">Visiting Cards</a></li>
+                <li><a href="#printing" class="hover:text-light-primary">Letterheads &amp; Envelopes</a></li>
+                <li><a href="#printing" class="hover:text-light-primary">Pamphlets &amp; Catalogues</a></li>
+                <li><a href="#printing" class="hover:text-light-primary">Books &amp; Notebooks</a></li>
+              </ul>
+            </div>
+            <div>
+              <p class="font-label text-label-sm text-zodiac-red uppercase tracking-wider mb-3">Zodiac Commercial Forms</p>
+              <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface-variant">
+                <li><a href="#zodiac-forms" class="hover:text-zodiac-red">Bill Books &amp; Invoice Books</a></li>
+                <li><a href="#zodiac-forms" class="hover:text-zodiac-red">Vouchers &amp; Challan Books</a></li>
+                <li><a href="#zodiac-forms" class="hover:text-zodiac-red">Continuous Computer Stationery</a></li>
+              </ul>
+            </div>
+            <div class="bg-light-surface-container-low rounded p-3 flex flex-col justify-between">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUPzvBXlUfHalSy0ACvzkkVgfKFOFWgICJfHh4PY-ZP3QCmr1DcByNRQFVOMtnwxYw4Kmev1mxDRB-Dm1-AY0xV_27f984ReJdgNCE36ik89tDjqy9Fq2UmungW6YWMmK9XHroaLKzGaOof63eLiBW0AmKWGlJMmLrJIFjfAcAuNet6v2xtylrUk3y81jwc3Z7qf_2Ten2AIkWaeIaiZnjiXrEKSJDfL1I1etL647XBMgXBIfQBOPAhSnp" alt="Stationery Collection" class="w-full h-24 object-cover rounded-sm mb-2" data-stitch-original-src="70dc9a23bee3771e===../../images/banner_stationery.jpg">
+              <span class="font-label text-label-sm text-light-on-surface">Bulk 400 GSM Offset Print</span>
+            </div>
+          </div>
+        </div>
+        <a href="#gifting" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Corporate Gifting</a>
+        <a href="#branding" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Branding</a>
+        <a href="#zodiac-forms" class="font-label text-label-lg text-zodiac-red hover:text-zodiac-red/80 transition-colors duration-state-change">Zodiac Forms</a>
+        <a href="#studio" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Customization Studio</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <div class="relative hidden xl:flex items-center">
+          <span class="material-symbols-outlined absolute left-3 text-light-outline text-title-md" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search mugs, cards, forms..." class="w-56 pl-9 pr-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-low font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <a href="#account" aria-label="Customer Account" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        </a>
+        <a href="#cart" aria-label="Shopping Cart" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-kompass-orange text-on-kompass-orange font-mono text-mono-sm tabular-nums">3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-8 py-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-6">
+          <div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full bg-light-primary-container text-light-on-primary-container">
+            <span class="w-2 h-2 rounded-full bg-kompass-green"></span>
+            <span class="font-label text-label-sm">www.kompassprint.com · B2B Print &amp; Gifting Partner</span>
+          </div>
+          <h1 class="font-display text-display-lg text-light-on-surface text-balance">
+            Everything Your Business Needs to Make an Impression.
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            Premium Printing, Creative Branding &amp; Customized Corporate Gifting – All Under One Roof.
+          </p>
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-kompass-purple/90 transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Explore Products</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+            <!-- COMPONENT: button-secondary -->
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded border border-light-primary text-light-primary bg-light-surface font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">design_services</span>
+              <span data-design-text-token="label-lg">Customize Your Product</span>
+            </button>
+          </div>
+          <!-- Dual Brand Trust Strip -->
+          <div class="pt-4 border-t border-light-outline-variant flex items-center gap-6">
+            <div class="flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDW3VFEjJpLZHHm16ESX22uCwSwNi1RnTO67XT4PSq2sf2Wisf7v2GcP5I6i6Np9d5Wi9n93zvJnpCn5mCXXk0otMj5gw9i2ibAYOL5Msclh_Hiout5h_i0ZsLBjL9kBUtX2ts3gRgV9oNuAEdGO2R04rSmBbyq2s4TDmFrN9G58YwxCIYymclWX2a4rcIEdc-GDlpMJsGgbR1rgBm38lYH6wrjIKZ20q47fkRKzZjxCEYrNtaCagBsfv0" alt="Kompass Print" class="h-8 w-auto object-contain" data-stitch-original-src="d1947d8bfa5f2cbd===../../uploads/kompass-logo_details-f57656.png">
+              <span class="font-body text-body-sm text-light-outline">+</span>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9neN5SpXvSFSwTGrvlsAj1wcj_1iVDKZacthRZ_3Icfn2_I_6vYcgOlj-74NyRmGo8PaD50GeokqK5XvzWvu8APBWqgPA7tVyVN27izTOpNjrYI0ISywK0Kr9EtStsf1e_0wo8Dv3i3Jxp9LJtZdB1Co2uBY_UrU0cIXUXbhB5cN-lcoXbiPpM8rTMVg1K4oyJm_EH43VxAVBuE6ieRX-VnBCbDqfquJDnSfxAShsiJOBAPXldStlb7k" alt="Zodiac Forms" class="h-6 w-auto object-contain" data-stitch-original-src="ee757a984348dfef===../../uploads/zodiac-forms-logo-1f73c2.png">
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Trusted by 1,400+ Indian enterprises</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="relative rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBd4xA5Tyx5IPVs0i-RyqEPCPJV2xK6s4GHR4g7RSA9GNrb9i08BPK--8qDpw5bQrKdsBPaV44g06SRXjukSlEVu27h-r0T2QASZBnmsq69PFrOa-6Q0kqq9exI7XQ65M2yntBcQv8MwSvilpXPn_9leyyJlc-p17pKc14pH_Kl_oBMxCLHeV3vlCm4JYmlpX46MPiwnb2QoY7UAR95Q4U6kUkp1hpfFZNj_UgFheEpxM45OQw6b03bfg" alt="Kompass Print curated collection of business stationery, corporate gifts, and branding materials" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="021c0b2b04d37123===../../images/hero_collection.jpg">
+            <div class="bg-light-surface/95 border-t border-light-outline-variant px-5 py-3.5 flex items-center justify-between gap-4">
+              <div>
+                <p class="font-title text-title-md text-light-on-surface">Live 3D Mockup Studio</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Upload your logo &amp; approve proofs before production</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">48-Hr Dispatch</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Major Service Pillars -->
+    <section id="printing" class="max-w-[1280px] mx-auto px-8 py-16 flex flex-col gap-16">
+      <!-- A. PRINTING -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">
+            Section A · Offset &amp; Digital
+          </div>
+          <h2 class="font-headline text-headline-lg text-light-on-surface">Printing Solutions</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Precision business stationery by Kompass Print paired with high-volume commercial &amp; continuous forms by Zodiac Forms.
+          </p>
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUPzvBXlUfHalSy0ACvzkkVgfKFOFWgICJfHh4PY-ZP3QCmr1DcByNRQFVOMtnwxYw4Kmev1mxDRB-Dm1-AY0xV_27f984ReJdgNCE36ik89tDjqy9Fq2UmungW6YWMmK9XHroaLKzGaOof63eLiBW0AmKWGlJMmLrJIFjfAcAuNet6v2xtylrUk3y81jwc3Z7qf_2Ten2AIkWaeIaiZnjiXrEKSJDfL1I1etL647XBMgXBIfQBOPAhSnp" alt="Business Stationery Collection" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="70dc9a23bee3771e===../../images/banner_stationery.jpg">
+          </div>
+        </div>
+        <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 gap-3">
+          <a href="#visiting-cards" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface">Visiting Cards</span>
+            <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">badge</span>
+          </a>
+          <a href="#letterheads" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface">Letterheads</span>
+            <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">description</span>
+          </a>
+          <a href="#envelopes" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface">Envelopes</span>
+            <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">mail</span>
+          </a>
+          <a href="#zodiac-forms" class="bg-light-surface p-4 rounded-md border border-zodiac-red/40 hover:border-zodiac-red transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface">Bill Books</span>
+            <span class="font-label text-label-sm text-zodiac-red">Zodiac</span>
+          </a>
+          <a href="#zodiac-forms" class="bg-light-surface p-4 rounded-md border border-zodiac-red/40 hover:border-zodiac-red transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface">Invoice Books</span>
+            <span class="font-label text-label-sm text-zodiac-red">Zodiac</span>
+          </a>
+          <a href="#zodiac-forms" class="bg-light-surface p-4 rounded-md border border-zodiac-red/40 hover:border-zodiac-red transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface">Vouchers</span>
+            <span class="font-label text-label-sm text-zodiac-red">Zodiac</span>
+          </a>
+          <a href="#zodiac-forms" class="bg-light-surface p-4 rounded-md border border-zodiac-red/40 hover:border-zodiac-red transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface">Challan Books</span>
+            <span class="font-label text-label-sm text-zodiac-red">Zodiac</span>
+          </a>
+          <a href="#pamphlets" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface">Pamphlets</span>
+            <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">newspaper</span>
+          </a>
+          <a href="#catalogues" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface">Catalogues</span>
+            <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">menu_book</span>
+          </a>
+          <a href="#books" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface">Books</span>
+            <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">auto_stories</span>
+          </a>
+          <a href="#notebooks" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface">Notebooks</span>
+            <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">book</span>
+          </a>
+          <a href="#zodiac-forms" class="bg-zodiac-red-container/50 p-4 rounded-md border border-zodiac-red hover:bg-zodiac-red-container transition-colors duration-state-change flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-on-zodiac-red-container">Continuous Computer Stationery</span>
+            <span class="material-symbols-outlined text-zodiac-red text-title-md" aria-hidden="true">receipt_long</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- B. CORPORATE GIFTING -->
+      <div id="gifting" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pt-8 border-t border-light-outline-variant">
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+            Section B · Custom Merch &amp; Kits
+          </div>
+          <h2 class="font-headline text-headline-lg text-light-on-surface">Corporate Gifting</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            18 customizable merchandise lines—from laser-engraved bottles and executive gift combos to eco-friendly jute &amp; canvas bags.
+          </p>
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDzh2qyB3uU-wW0bTzs8dFR4jfOMpbrWAkpLn8VEUlBdF_zpGzVR6iZy_HpOSkIALRg4KE1WkPWj0UKECqxPep9x0HCOxrGfBxdso-vEQ4VKwhKesSPcvte1yVUyKhYIYS821iaOU7MmRk7bH5tElPtUbrZS3cmJBF9X3lJymjkyPw6VvZZnWY4dMNzw3Ji3fvGKAEXlzWGzq07aDq3DHr3HVvZwdu0rqbyXvaMWVQ9gb5BsJk_Ar6LFOtUtxhlnY4" alt="Premium Corporate Gift Sets" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="d9e353e481f5db44===../../images/banner_corporate_gifts.jpg">
+          </div>
+        </div>
+        <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 gap-3">
+          <a href="#pens" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Customized Pens</a>
+          <a href="#diaries" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Diaries</a>
+          <a href="#keychains" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Keychains</a>
+          <a href="#mugs" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Coffee Mugs</a>
+          <a href="#bottles" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Insulated Bottles</a>
+          <a href="#mobile-stands" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Mobile Stands</a>
+          <a href="#pen-stands" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Pen Stands</a>
+          <a href="#wooden-gifts" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Wooden Gifts</a>
+          <a href="#gift-combos" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Gift Combos</a>
+          <a href="#jute-bags" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Jute Bags</a>
+          <a href="#canvas-bags" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Canvas Bags</a>
+          <a href="#paper-bags" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Paper Bags</a>
+          <a href="#felt-bags" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Felt Bags</a>
+          <a href="#laptop-bags" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Laptop Bags</a>
+          <a href="#trophies" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Trophies</a>
+          <a href="#shields" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Shields</a>
+          <a href="#calendars" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Calendars</a>
+          <a href="#tshirts" class="bg-light-surface px-4 py-3 rounded-md border border-light-outline-variant hover:border-kompass-green transition-colors duration-state-change font-title text-title-md text-light-on-surface">Customized T-Shirts</a>
+        </div>
+      </div>
+
+      <!-- C. BRANDING -->
+      <div id="branding" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pt-8 border-t border-light-outline-variant">
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">
+            Section C · Signage &amp; Spaces
+          </div>
+          <h2 class="font-headline text-headline-lg text-light-on-surface">Branding &amp; Signage</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            End-to-end indoor and outdoor brand installations—from 3D acrylic letter boards to exhibition roll-up standees.
+          </p>
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCz5DKvErKvE2fmoKAQyR5hhF4keKKFL7oW5R3ewUhNZH3EbH-S8sA1twyhZcnbtaOTfazkm7TDRu-NG7mgk3qM3IT7EHdgy-9LQLF6RpAWe2JmSHKtKWrY8aEfXvMg1w_tBWpzdebaTPa_mce_UwA9pub2DtJ78N-Vzs0wxtAhAZtWhy3S5r2kTp6XdhMIaymP-WNnnmPsza6zeclp55qPPAC52yrwkwTQVDQrogkclry_ioOHFVVxqcMCj1y0v7Q" alt="Office Branding and Signage Solutions" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="f19d96ee7d2c4fa2===../../images/banner_branding_signage.jpg">
+          </div>
+        </div>
+        <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <a href="#flex" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-kompass-orange transition-colors duration-state-change flex flex-col gap-2">
+            <span class="material-symbols-outlined text-light-tertiary text-headline-md" aria-hidden="true">flag</span>
+            <span class="font-title text-title-md text-light-on-surface">Flex Printing</span>
+          </a>
+          <a href="#vinyl" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-kompass-orange transition-colors duration-state-change flex flex-col gap-2">
+            <span class="material-symbols-outlined text-light-tertiary text-headline-md" aria-hidden="true">layers</span>
+            <span class="font-title text-title-md text-light-on-surface">Vinyl Printing</span>
+          </a>
+          <a href="#3d-letters" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-kompass-orange transition-colors duration-state-change flex flex-col gap-2">
+            <span class="material-symbols-outlined text-light-tertiary text-headline-md" aria-hidden="true">lightbulb</span>
+            <span class="font-title text-title-md text-light-on-surface">3D Letter Boards</span>
+          </a>
+          <a href="#lollipop" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-kompass-orange transition-colors duration-state-change flex flex-col gap-2">
+            <span class="material-symbols-outlined text-light-tertiary text-headline-md" aria-hidden="true">signpost</span>
+            <span class="font-title text-title-md text-light-on-surface">Lollipop Signboards</span>
+          </a>
+          <a href="#standees" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-kompass-orange transition-colors duration-state-change flex flex-col gap-2">
+            <span class="material-symbols-outlined text-light-tertiary text-headline-md" aria-hidden="true">view_carousel</span>
+            <span class="font-title text-title-md text-light-on-surface">Roll-up Standees</span>
+          </a>
+          <a href="#indoor" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-kompass-orange transition-colors duration-state-change flex flex-col gap-2">
+            <span class="material-symbols-outlined text-light-tertiary text-headline-md" aria-hidden="true">meeting_room</span>
+            <span class="font-title text-title-md text-light-on-surface">Indoor Branding</span>
+          </a>
+          <a href="#outdoor" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-kompass-orange transition-colors duration-state-change flex flex-col gap-2">
+            <span class="material-symbols-outlined text-light-tertiary text-headline-md" aria-hidden="true">storefront</span>
+            <span class="font-title text-title-md text-light-on-surface">Outdoor Branding</span>
+          </a>
+          <a href="#office" class="bg-light-surface p-4 rounded-md border border-light-outline-variant hover:border-kompass-orange transition-colors duration-state-change flex flex-col gap-2">
+            <span class="material-symbols-outlined text-light-tertiary text-headline-md" aria-hidden="true">corporate_fare</span>
+            <span class="font-title text-title-md text-light-on-surface">Office Branding</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sister Brand Spotlight: Zodiac Forms -->
+    <section id="zodiac-forms" class="bg-light-surface border-y border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-8 py-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9neN5SpXvSFSwTGrvlsAj1wcj_1iVDKZacthRZ_3Icfn2_I_6vYcgOlj-74NyRmGo8PaD50GeokqK5XvzWvu8APBWqgPA7tVyVN27izTOpNjrYI0ISywK0Kr9EtStsf1e_0wo8Dv3i3Jxp9LJtZdB1Co2uBY_UrU0cIXUXbhB5cN-lcoXbiPpM8rTMVg1K4oyJm_EH43VxAVBuE6ieRX-VnBCbDqfquJDnSfxAShsiJOBAPXldStlb7k" alt="Zodiac Forms Logo" class="h-10 w-auto object-contain" data-stitch-original-src="ee757a984348dfef===../../uploads/zodiac-forms-logo-1f73c2.png">
+            <span class="px-3 py-1 rounded-full bg-zodiac-red-container text-on-zodiac-red-container font-label text-label-sm">Sister Brand Division</span>
+          </div>
+          <h2 class="font-headline text-headline-lg text-light-on-surface">Commercial Printing by Zodiac Forms</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Dedicated industrial presses for multi-part NCR bill books, GST invoice books, numbered challan pads, and tractor-fed continuous computer stationery.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-zodiac-red text-on-zodiac-red font-label text-label-lg hover:bg-zodiac-red/90 transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Explore Zodiac Forms</span>
+            </button>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCM0ehpED5qKHAwZyuZjHxHiJPfYYtBUvOF4OaNiOAVEW8RMamLMW0ISJruL_jles5ul6bt7ApZkp1IEanuuUEtIfl3Qji7U25BOXm_-WfQyvJm4K3L6fBsscALocuDTLllml-Rg7JM0NrAkJHup3NsXUnAktfqRorsOj_d_ePEEh71vDsHMjjH_aIxv0S26dW9SZi34ruA-Mj87LQXi6B4FBC6do1dN-NKRJAQUHOy-xdQkVPm7YpsGlfrsg" alt="Commercial Printing by Zodiac Forms" class="w-full aspect-[16/9] object-cover rounded-lg border border-light-outline-variant shadow-sm" data-stitch-original-src="eef48324b200a2bd===../../images/banner_zodiac_forms.jpg">
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Bestsellers Grid -->
+    <section class="max-w-[1280px] mx-auto px-8 py-16">
+      <div class="flex items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="font-headline text-headline-lg text-light-on-surface">Popular B2B Products</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">Ready for instant logo upload &amp; live mockup approval</p>
+        </div>
+        <a href="#catalog" class="font-label text-label-lg text-light-primary hover:underline">View Full Catalog</a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface rounded-md border border-light-outline-variant overflow-hidden shadow-sm flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2o9ZNfslbdrU9BOkAuOZSRyEJrIIU6ckevogcMyzd94HifvyaFTtATvw4iOeX-QbSP6QvCLpt0nyaZHPOpE1qDimT6lFks9zqcEonj0zcGqTbUl_4S4XpG9mgEOx0aHclpceB6hj_EEZTSthK2tp9K-H40-TFwL6vsd-Rzn3Td4UK7LFMOXmhn85s239lb-WV_FOdq5L8KUYF0ytmVTZ7IzurTcffdAY7Nh4vFCA8aShMrK6xqCtv-XtsMPM" alt="Matte Laminated Visiting Cards" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="fce5eb8b24f4b8fa===../../images/prod_visiting_cards.jpg">
+          <div class="p-5 flex flex-col gap-2 flex-1">
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">400 GSM Visiting Cards</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Spot UV &amp; Matte Lamination · MOQ 100</p>
+            <footer class="pt-3 mt-auto border-t border-light-outline-variant flex items-center justify-between gap-2">
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹690</span>
+              <button type="button" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-kompass-purple/90">Customize</button>
+            </footer>
+          </div>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface rounded-md border border-light-outline-variant overflow-hidden shadow-sm flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlCW4txE0mUBgGlK6Dz4SAx4jY46LfXizt2GFzRE7z-4mqo78yjkIJK0YEowl7jAX42XJrUgw1xIaLHuU4CuUQwd8Kv3PPEXY2eHcBfoCYNZW-Kwv38hnBgLJGLYCZ5mWFFgKzrK4eLr7j3CR5I5vMcOFF1IZOxZtbcm_5axrdvqNkWIU4Qy2y2IWM1kDqNBfTiJiRx2crCYmZxFFfTeEKgDXbXmDh1oa7Q8xzlziiuMGLb0W7dkX_NI5k_iFTSQ" alt="Insulated Stainless Steel Bottle" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="bb5c94b995734a4f===../../images/prod_insulated_bottle.jpg">
+          <div class="p-5 flex flex-col gap-2 flex-1">
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Vacuum Insulated Bottle</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Laser Engraved 500ml · MOQ 25</p>
+            <footer class="pt-3 mt-auto border-t border-light-outline-variant flex items-center justify-between gap-2">
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹485</span>
+              <button type="button" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-kompass-purple/90">Customize</button>
+            </footer>
+          </div>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface rounded-md border border-light-outline-variant overflow-hidden shadow-sm flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmLfYeCShBTwa9Pt85MD2zVHG6ImOdN2FvJ-OtAQK5_dChodn4zsUnH-hcjSnhOZo8W875GnvmBydd3oRosgFvdPB-nIVsTsvdNIZFr8EPh41FQJW8SZRHeq2Vp138qV_I-dmjOf82kUDvi5WMepHu614ipFFvOgzj8_M-XEqWV3mHc3Gt6Wv_TDpZtV1jsi8x2UhFI_dc6MbMmuysQoYe74fjZLz6ldTah2Y8HsOmsXEgDvcUDXt6mw" alt="Ceramic Matte Coffee Mug" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="8d4f29f9b9f9bdca===../../images/prod_coffee_mug.jpg">
+          <div class="p-5 flex flex-col gap-2 flex-1">
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Custom Ceramic Mug</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Full-Wrap Sublimation · MOQ 20</p>
+            <footer class="pt-3 mt-auto border-t border-light-outline-variant flex items-center justify-between gap-2">
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹210</span>
+              <button type="button" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-kompass-purple/90">Customize</button>
+            </footer>
+          </div>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface rounded-md border border-light-outline-variant overflow-hidden shadow-sm flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBjGa1ei5lIM2hyAv8LifRNky-xW5X3vYeXqMAWu9tEOUpEBzxzvE6hnT8_fytIrrAN0Xw5STecYny469AXkU0qKdUGf7XKCAxN-V1QeoF4FAN0CApa5bAAIC__TYSM0dpecvdHIzoVjMaanc2x1uUP6OBGJ7J44YNj5a5LUaQr6P4mnmpWv4axwfOQARXpzZhrJauHk_2egk-oM0ZZ9QZj4ACe64yPN_5V66s3BWFYMVSursrd7dyxRwNuFw" alt="Executive Diary and Metal Pen" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="553c018dff8333e6===../../images/prod_leather_diary.jpg">
+          <div class="p-5 flex flex-col gap-2 flex-1">
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">A5 Corporate Diary &amp; Pen</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Debossed PU Leather · MOQ 50</p>
+            <footer class="pt-3 mt-auto border-t border-light-outline-variant flex items-center justify-between gap-2">
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹360</span>
+              <button type="button" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-kompass-purple/90">Customize</button>
+            </footer>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-surface border-t border-light-outline-variant mt-auto">
+    <div class="max-w-[1280px] mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="flex flex-col gap-4">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDW3VFEjJpLZHHm16ESX22uCwSwNi1RnTO67XT4PSq2sf2Wisf7v2GcP5I6i6Np9d5Wi9n93zvJnpCn5mCXXk0otMj5gw9i2ibAYOL5Msclh_Hiout5h_i0ZsLBjL9kBUtX2ts3gRgV9oNuAEdGO2R04rSmBbyq2s4TDmFrN9G58YwxCIYymclWX2a4rcIEdc-GDlpMJsGgbR1rgBm38lYH6wrjIKZ20q47fkRKzZjxCEYrNtaCagBsfv0" alt="Kompass Print" class="h-11 w-auto object-contain self-start" data-stitch-original-src="d1947d8bfa5f2cbd===../../uploads/kompass-logo_details-f57656.png">
+        <p class="font-body text-body-sm text-light-on-surface-variant">
+          India&#39;s integrated B2B hub for commercial printing, corporate gifting, and indoor/outdoor branding.
+        </p>
+        <div class="pt-2">
+          <span class="font-label text-label-sm text-light-outline block mb-2">Sister Brand</span>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9neN5SpXvSFSwTGrvlsAj1wcj_1iVDKZacthRZ_3Icfn2_I_6vYcgOlj-74NyRmGo8PaD50GeokqK5XvzWvu8APBWqgPA7tVyVN27izTOpNjrYI0ISywK0Kr9EtStsf1e_0wo8Dv3i3Jxp9LJtZdB1Co2uBY_UrU0cIXUXbhB5cN-lcoXbiPpM8rTMVg1K4oyJm_EH43VxAVBuE6ieRX-VnBCbDqfquJDnSfxAShsiJOBAPXldStlb7k" alt="Zodiac Forms" class="h-6 w-auto object-contain" data-stitch-original-src="ee757a984348dfef===../../uploads/zodiac-forms-logo-1f73c2.png">
+        </div>
+      </div>
+      <div>
+        <h3 class="font-title text-title-md text-light-on-surface mb-3">Services</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface-variant">
+          <li><a href="#printing" class="hover:text-light-primary">Printing &amp; Stationery</a></li>
+          <li><a href="#gifting" class="hover:text-light-primary">Corporate Gifting</a></li>
+          <li><a href="#branding" class="hover:text-light-primary">Signage &amp; Branding</a></li>
+          <li><a href="#zodiac-forms" class="hover:text-zodiac-red">Zodiac Business Forms</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-title text-title-md text-light-on-surface mb-3">Platform</h3>
+        <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-surface-variant">
+          <li><a href="#studio" class="hover:text-light-primary">Customization Studio</a></li>
+          <li><a href="#track" class="hover:text-light-primary">Order Tracking</a></li>
+          <li><a href="#clients" class="hover:text-light-primary">Our Clients</a></li>
+          <li><a href="#admin" class="hover:text-light-primary">Admin Portal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-title text-title-md text-light-on-surface mb-3">Contact</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">orders@kompassprint.com</p>
+        <p class="font-mono text-mono-sm text-light-on-surface-variant mt-1">www.kompassprint.com</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant mt-2">Mumbai · Bengaluru · Delhi NCR</p>
+      </div>
+    </div>
+  </footer>
+
+
+</body></html>

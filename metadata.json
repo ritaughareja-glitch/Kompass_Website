@@ -1,0 +1,6 @@
+{
+  "name": "Kompass Print & Zodiac Forms",
+  "description": "Integrated Indian B2B e-commerce platform, interactive product customization studio, artwork management hub, and operations dashboard for Kompass Print and Zodiac Forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
